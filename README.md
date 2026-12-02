@@ -24,7 +24,6 @@ Historical planning and design. Active implementation lives in the related
 code repositories below.
 
 - [Scratch checklist](projects/project-notes.md)
-- [Career-page snapshots](projects/career-page-snapshots/) — [intent](projects/career-page-snapshots/intent.md) and [V1 plan](projects/career-page-snapshots/plan.md) for a Prefect/Postgres job-board collector
 - [Fantasy football](projects/fantasy-football/) — historical [schema charter](projects/fantasy-football/schema-design.md) and [data-model ideas](projects/fantasy-football/data-model-ideas.md)
 
 ### Research
